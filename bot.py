@@ -10,7 +10,8 @@ import threading
 # BOT SOZLAMALARI
 # ==============================
 
-TOKEN = "TOKEN_BU_YERGA"
+import os
+TOKEN = os.getenv("BOT_TOKEN")
 ADMIN_ID = 6562133334  # Bu yerga o'z Telegram ID raqamingizni yozing
 
 bot = telebot.TeleBot(TOKEN)
